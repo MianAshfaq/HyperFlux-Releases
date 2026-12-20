@@ -1,22 +1,28 @@
 # HyperFlux — All-in-One Downloader, Cinema 4K Player, Smart TV Cast & AirBeam
 
 **Publisher:** Cyberoly ([https://cyberoly.com](https://cyberoly.com))  
-**Latest Version:** v2.0.0 · **Platform:** Windows 10 / 11 (x64) · **License:** Free (1-Year Free License included on install)
+**Latest Version:** v2.1.0 · **Platform:** Windows 10 / 11 (x64) · **License:** Free (1-Year Free License included on install)
 
 > **Why install 5 separate apps when one fast, modern desktop app does it all?**  
-> **HyperFlux** replaces your torrent client, web video downloader, media player, music visualizer, TV caster, and Wi-Fi file/chat transfer tool — all inside one clean Windows app with **Day Mode (default) & Night Mode**, **no Python setup required**, and **built-in privacy protections**.
+> **HyperFlux** replaces your torrent client, web video downloader, media player, music visualizer, TV caster, and Wi-Fi file/chat transfer tool — all inside one clean Windows app with **Day Mode (default) & Night Mode**, **bundled FFmpeg**, **no Python setup required**, and **built-in privacy protections**.
 
 ---
 
 ## ⬇️ Download HyperFlux for Windows
 
-➡️ **[Go to Latest Release (v2.0.0)](https://github.com/MianAshfaq/HyperFlux-Releases/releases/latest)**
+➡️ **[Go to Latest Release (v2.1.0)](https://github.com/MianAshfaq/HyperFlux-Releases/releases/latest)**
 
 | File | Size | Best For |
 |---|---|---|
-| **[HyperFlux-Setup-2.0.0.exe](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.0.0/HyperFlux-Setup-2.0.0.exe)** | `174.2 MB` | **Recommended** — 1-click Windows installer (Start Menu & Desktop shortcut option, `magnet:` link handler, uninstaller) |
-| **[HyperFlux-Portable-2.0.0-win64.zip](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.0.0/HyperFlux-Portable-2.0.0-win64.zip)** | `260.9 MB` | **Portable** — no installation; unzip and run `HyperFlux.exe` |
-| **[SHA256SUMS.txt](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.0.0/SHA256SUMS.txt)** | `195 B` | Verify download integrity with SHA-256 checksums |
+| **[HyperFlux-Setup-2.1.0.exe](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/HyperFlux-Setup-2.1.0.exe)** | `202.0 MB` | **Recommended** — 1-click Windows installer (bundled FFmpeg, Start Menu & Desktop shortcut option, `magnet:` link handler, uninstaller) |
+| **[HyperFlux-Portable-2.1.0-win64.zip](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/HyperFlux-Portable-2.1.0-win64.zip)** | `300.7 MB` | **Portable** — no installation; unzip and run `HyperFlux.exe` |
+| **[SHA256SUMS.txt](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/SHA256SUMS.txt)** | `195 B` | Verify download integrity with SHA-256 checksums |
+
+### 🆕 What's New in v2.1.0
+- **Fixed YouTube Playlist Separate Audio & Video:** Static **FFmpeg** is now bundled directly inside both the installer & portable build — 1080p/4K video & audio merge cleanly into **one complete MP4 file** (with automatic single-file MP4 fallback if FFmpeg is ever unavailable).
+- **Interactive Playlist Video Picker:** Adding, fetching, or browsing any playlist opens a checklist of all videos — search, **Select All / None / Invert**, pick one by one, and click **Download All** or **Download Selected**.
+- **Fixed Browser Extension (`v2.1.0`):** Live auto-pairing refresh, automatic `401` retry, 15s timeout, Shorts/Reels detection, fullscreen auto-hide, and backup pairing-token input.
+- **In-App Update Notice & Verified Downloader:** Full *"What's New"* dialog with progress bar, SHA-256 verification, and 1-click installer launch.
 
 ---
 
