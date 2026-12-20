@@ -15,14 +15,13 @@
 | File | Size | Best For |
 |---|---|---|
 | **[HyperFlux-Setup-2.1.0.exe](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/HyperFlux-Setup-2.1.0.exe)** | `202.0 MB` | **Recommended** — 1-click Windows installer (bundled FFmpeg, Start Menu & Desktop shortcut option, `magnet:` link handler, uninstaller) |
-| **[HyperFlux-Portable-2.1.0-win64.zip](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/HyperFlux-Portable-2.1.0-win64.zip)** | `300.7 MB` | **Portable** — no installation; unzip and run `HyperFlux.exe` |
 | **[SHA256SUMS.txt](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.0/SHA256SUMS.txt)** | `195 B` | Verify download integrity with SHA-256 checksums |
 
 ### 🆕 What's New in v2.1.0
-- **Fixed YouTube Playlist Separate Audio & Video:** Static **FFmpeg** is now bundled directly inside both the installer & portable build — 1080p/4K video & audio merge cleanly into **one complete MP4 file** (with automatic single-file MP4 fallback if FFmpeg is ever unavailable).
+- **Fixed YouTube Playlist Separate Audio & Video:** Static **FFmpeg** is now bundled directly inside the installer — 1080p/4K video & audio merge cleanly into **one complete MP4 file** (with automatic single-file MP4 fallback if FFmpeg is ever unavailable).
 - **Interactive Playlist Video Picker:** Adding, fetching, or browsing any playlist opens a checklist of all videos — search, **Select All / None / Invert**, pick one by one, and click **Download All** or **Download Selected**.
 - **Fixed Browser Extension (`v2.1.0`):** Live auto-pairing refresh, automatic `401` retry, 15s timeout, Shorts/Reels detection, fullscreen auto-hide, and backup pairing-token input.
-- **In-App Update Notice & Verified Downloader:** Full *"What's New"* dialog with progress bar, SHA-256 verification, and 1-click installer launch.
+- **1-Click Automatic Silent In-App Updater:** Full *"What's New"* dialog downloads over HTTPS, verifies SHA-256, installs silently, and automatically restarts HyperFlux into the new version (with 15-min live update & notice polling).
 
 ---
 
