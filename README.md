@@ -1,7 +1,7 @@
 # HyperFlux — All-in-One Downloader, Cinema 4K Player, Smart TV Cast & AirBeam
 
 **Publisher:** Cyberoly ([https://cyberoly.com](https://cyberoly.com))  
-**Latest Version:** v2.1.1 · **Platform:** Windows 10 / 11 (x64) · **License:** Free (1-Year Free License included on install)
+**Latest Version:** v2.2.0 · **Platform:** Windows 10 / 11 (x64) · **License:** Free (1-Year Free License included on install)
 
 > **Why install 5 separate apps when one fast, modern desktop app does it all?**  
 > **HyperFlux** replaces your torrent client, web video downloader, media player, music visualizer, TV caster, and Wi-Fi file/chat transfer tool — all inside one clean Windows app with **Day Mode (default) & Night Mode**, **bundled FFmpeg**, **no Python setup required**, and **built-in privacy protections**.
@@ -10,16 +10,17 @@
 
 ## ⬇️ Download HyperFlux for Windows
 
-➡️ **[Go to Latest Release (v2.1.1)](https://github.com/MianAshfaq/HyperFlux-Releases/releases/latest)**
+➡️ **[Go to Latest Release (v2.2.0)](https://github.com/MianAshfaq/HyperFlux-Releases/releases/latest)**
 
 | File | Size | Best For |
 |---|---|---|
-| **[HyperFlux-Setup-2.1.1.exe](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.1/HyperFlux-Setup-2.1.1.exe)** | `202.0 MB` | **Recommended** — 1-click Windows installer (bundled FFmpeg, Start Menu & Desktop shortcut option, `magnet:` link handler, uninstaller) |
-| **[SHA256SUMS.txt](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.1.1/SHA256SUMS.txt)** | `195 B` | Verify download integrity with SHA-256 checksums |
+| **[HyperFlux-Setup-2.2.0.exe](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.2.0/HyperFlux-Setup-2.2.0.exe)** | `202.0 MB` | **Recommended** — 1-click Windows installer (bundled FFmpeg, Start Menu & Desktop shortcut option, `magnet:` link handler, uninstaller) |
+| **[SHA256SUMS.txt](https://github.com/MianAshfaq/HyperFlux-Releases/releases/download/v2.2.0/SHA256SUMS.txt)** | `195 B` | Verify download integrity with SHA-256 checksums |
 
-### 🆕 What's New in v2.1.1
-- **Fixed Browser Extension Pairing Override (`v2.1.1`):** Checks all candidate tokens (`cachedToken`, manually saved token, and `pairing.json`) so a stale `pairing.json` can never overwrite a valid pasted token; popup updates cleanly to *"✓ Paired & connected!"*.
-- **Includes Everything from v2.1.0:** Bundled static **FFmpeg** (merged YouTube playlist MP4s + single-file fallback), interactive **Playlist Video Picker**, **1-click automatic silent in-app updater with restart**, and **15-min live update & notice polling**.
+### 🆕 What's New in v2.2.0
+- **AirBeam Immediate Port & Transfer Shutdown:** Clicking **Stop AirBeam** immediately revokes token/PIN/device, force-closes every active client/streaming socket, disables keep-alive & browser caching, and closes the listening port immediately.
+- **AirBeam Strict One-Device Lock (ON by Default):** First device claims the link via `HttpOnly; SameSite=Strict` cookie + IP + User-Agent hash; any second device gets **`403 Forbidden`**. Includes live lock status badge & **`↻ New Link & PIN`** (Multi-Device Room is now opt-in).
+- **Includes Everything from v2.1.1 / v2.1.0:** Bundled static **FFmpeg** (merged YouTube playlist MP4s), interactive **Playlist Video Picker**, fixed **Browser Extension**, **1-click silent automatic in-app updater with restart**, and **15-min live update & notice polling**.
 
 ---
 
